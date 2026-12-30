@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c0716">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Marrowfall">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Marrowfall</title>
+<meta name="description" content="A 3D action game you play in the browser: a story campaign about burying a king, and a roguelike about climbing him before he lands.">
+<meta property="og:title" content="Marrowfall">
+<meta property="og:description" content="A 3D action game you play in the browser, on a computer or a phone: a story campaign about burying a king, and a roguelike about climbing him before he lands.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marrowfall.github.io/">
+<meta property="og:image" content="https://marrowfall.github.io/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="Marrowfall is a 3D top-down action roguelike played in the browser, on a computer or on a phone with touch controls. Pick a hero and a weapon, chain light and heavy attacks into combos, deflect blows, and climb three procedurally generated arenas to one of four final bosses on the body of a falling king. It has a skill tree, weapon grafts, paired-weapon combos, elemental reactions, relics and unlocks, in a bold ink-outlined toon style with music. Similar genre: hack-and-slash dungeon crawler.">
+  <script type="module" crossorigin src="./game.js"></script>
+  <link rel="stylesheet" crossorigin href="./style.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="ui"></div>
+<button id="turn" type="button"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="38" y="14" width="44" height="78" rx="8"/><path d="M52 24h16"/><path class="a" d="M22 70a46 46 0 0 0 30 38M52 108l-13 1M52 108l-5-12"/></svg><b class="p">Turn your phone sideways</b><b class="d">Make the window wider</b><span class="p l">or tap here and it turns by itself</span><span class="p n">If nothing happens, switch off the rotation lock</span></button>
+</body>
+</html>
